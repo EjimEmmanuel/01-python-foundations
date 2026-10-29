@@ -1,568 +1,131 @@
-source .venv/bin/activate
+## PROJECT PROCEDURES
+1. Set up Git correctly
 
-Your finished project will include:
+Read GIT_WORKFLOW.md to understand the required branch setup. A branch is a separate line of development in Git. Follow the instructions there rather than guessing which branch to create or switch to.
 
-- an object-oriented Stone Lines game engine;
-- placement and movement phases;
-- winner detection;Placemen_loop
-- graph-based movement rules;
-- strong input validation;
-- a polished terminal interface using Rich;
-- player names and session scores;
-- JSON-backed all-time statistics;
-- automated tests using pytest;
-- a virtual environment and dependency file;
-- Git commits showing the development history;
-- a professional project README.
+2. Understand the reading path:
+Open START_HERE.md, followed by 01_READINGS/READING_MAP.md. Then study Chapters 1 and 2.
 
+3. check your understanding:
+Work through the related examples and questions in 02_PRACTICE/. When a concept isn't clear, revisit the corresponding reading.
 
+4. Start Task 00:
+After the initial reading and teacher kickoff, read PROJECT_OVERVIEW.md, PROJECT_GUIDE.md, and IMPLEMENTATION_RULES.md as directed. Inspect the prepared application's README, then follow the codebase guides.
 
-```text
-week-05-stone-lines-arena/
-├── README.md
-├── PACKAGE_MANIFEST.md
-├── project_spec/
-├── student/
-├── teacher/
-└── reference_solution/
-```
+5. Complete one task at a time:
+Work through Task 00, then Task 01, and continue in order through Task 06. Read additional chapters when needed. Explain your approach and obtain the required teacher checkpoint before proceeding.
 
+6. Verify and reflect:
+Use the knowledge check as instructed, consult the verification guide, complete the final acceptance checklist, demonstrate your work, and finish 05_ASSESSMENT/REFLECTION.md.
 
+# Stage B — Read alongside the project
 
-Read this before Mission 1.
+5. Before each task, read its **Required reading** chapters and explain the relevant ideas. Task 01 calls for Chapters 2–3; Tasks 02–03 call for Chapter 4; Task 04 calls for Chapter 5; Task 05 calls for Chapters 1 and 4–7.
 
-Return to it whenever you are unsure about:
+## Help and integrity
+If you get stuck: re-read the relevant chapter; inspect the specified function's API; trace one board on paper; write a failing test; then ask the teacher for a hint. Do not copy the complete reference solution from another person or ask AI to write the whole function. Explain your own submitted code.   
+ 
 
-- board positions;
-- winning lines;
-- placement rules;
-- movement rules;
-- which positions are connected;
-- when the phase changes;
-- replay behaviour;
-- required game commands.
-Do not change the game rules because another design seems interesting. Buildunderlying this version first.
 
+## GIT WORKFLOW
 
-### `project_spec/ARCHITECTURE_AND_SCOPE.md`
-
-This explains where different responsibilities should eventually live and which features are outside Week 5.
-
-Read it once after `GAME_RULES.md` and revisit it during Mission 5, when you refactor the project into clearer modules.
-
-Do not try to create the final architecture immediately. The project will grow toward it.
-
----
-
-
-# 4. Read `WEEK_05_STUDENT_GUIDE.md` before Mission 0
-
-After finishing this file, read:
-
-```text
-student/WEEK_05_STUDENT_GUIDE.md
-```
-
-### Missions
-
-
-## Mission 7 — `07_PERSISTENCE_AND_REPLAY.md`
-
-### Purpose
-
-Reuse your Week 4 JSON knowledge inside a real application.
-
-### Main ideas
-
-- persistence;
-- loading JSON;
-- saving JSON;
-- defensive file handling;
-- session versus all-time statistics;
-- replay without restarting Python.
-
-### Success means
-
-Completed match results survive after the application closes and reopens.
-
-A missing or malformed statistics file must not crash the whole game.
-
----
-
-# 3. The `student/` folder is your main learning area
-
-Most of your work this week is guided from the `student/` folder.
-
-It contains:
-
-```text
-student/
-├── START_HERE.md
-├── WEEK_05_STUDENT_GUIDE.md
-├── missions/
-├── resources/
-└── starter/
-```
-
-### MAP
-
-```text
-week-05-stone-lines-arena/
-├── README.md
-├── PACKAGE_MANIFEST.md
-├── project_spec/
-├── student/
-├── teacher/
-└── reference_solution/
-```
-
-
-```text
-student/missions/
-├── 00_ENGINEERING_SETUP.md
-├── 01_BOARD_AND_STATE.md
-├── 02_PLACEMENT_ENGINE.md
-├── 03_WINNER_DETECTION.md
-├── 04_MOVEMENT_GRAPH.md
-├── 05_ARCHITECTURE_REFACTOR.md
-├── 06_RICH_UI.md
-├── 07_PERSISTENCE_AND_REPLAY.md
-└── 08_TEST_BREAK_RELEASE.md
-```
-
-
-# 8. Folders you should not use as normal student material
-
-You may be able to see the following folders in the package:
-
-```text
-teacher/
-reference_solution/
-```
-
-They are intentionally separate from your learning path.
-
-
-
-## `reference_solution/`
-
-This contains a complete known-good version of Stone Lines: Arena v1.0.
-
-Do **not** use it while building the project.
-
-Do not open it because you are stuck.
-
-Use the normal help path instead:
-
-```text
-think
-  ↓
-read your code
-  ↓
-read the current mission
-  ↓
-check the specification
-  ↓
-use your notes/resources
-  ↓
-ask for a teacher hint
-  ↓
-use AI for coaching if allowed
-```
-
-
-
-The exact reading and working order
-
-If you are unsure what to do next, follow this sequence.
-
-## Before coding anything
-
-Read, in this order:
-
-```text
-1. student/START_HERE.md
-2. student/WEEK_05_STUDENT_GUIDE.md
-3. project_spec/GAME_RULES.md
-4. project_spec/ARCHITECTURE_AND_SCOPE.md
-5. student/starter/README.md
-6. student/missions/00_ENGINEERING_SETUP.md
-```
-# 10. How to work through every mission
-
-For every mission, use the same engineering routine.
-
-## Step 1 — Read the mission completely
-
-Do not start typing code after reading only the first paragraph.
-
-Understand:
-
-- the goal;
-- the required behaviour;
-- the constraints;
-- the checkpoint.
-
-## Step 2 — Read the relevant specification
-
-If the mission changes game behaviour, check `GAME_RULES.md`.
-
-If the mission changes structure, check `ARCHITECTURE_AND_SCOPE.md`.
-
-If you are unsure what counts as finished, check the relevant section of `ACCEPTANCE_CRITERIA.md`.
-
-## Step 3 — Design before coding
-
-Before changing the program, answer questions such as:
-
-- What data must change?
-- What should stay unchanged?
-- Which object or file owns this responsibility?
-- What should happen when the action is invalid?
-- How will I prove this works?
-
-For larger changes, write brief pseudocode first.
-
-## Step 4 — Build the smallest working version
-
-Do not try to solve the whole remaining project at once.
-
-Implement only the current requirement.
-
-## Step 5 — Test the happy path
-
-Try the normal expected behaviour.
-
-## Step 6 — Test bad input and edge cases
-
-Try to break your own code.
-
-Examples:
-
-- occupied position;
-- position 0;
-- position 10;
-- text where a number is expected;
-- moving another player's stone;
-- moving to an unconnected position.
-
-## Step 7 — Run automated tests when available
-
-Use pytest once the project reaches the testing stage.
-
-Do not ignore a failing test because the game "seems to work" when played manually.
-
-## Step 8 — Explain the result
-
-Before moving on, make sure you can explain:
-
-- what you changed;
-- why you changed it;
-- what data changed;
-- what rule is being enforced;
-- how you tested it.
-
-
-## Step 9 — Commit the milestone
-
-When a meaningful checkpoint works, commit it to Git with a useful message.
-
-For example:
-
-```text
-feat: add placement validation
-
-test: add winner detection tests
-
-refactor: separate game engine from terminal UI
-```
-
-
-## Step 10 — Pass the mission checkpoint
-
-Do not move to the next mission because you are bored with the current one.
-
-Move on when the checkpoint works and you can explain it.
-
----
-
-# 11. How to use hints without giving away the learning
-
-When you are stuck, do not immediately ask for finished code.
-
-Use this order:
-
-### Hint Level 1 — Question
-
-Ask for a question that helps you think about the problem.
-
-Example:
-
-> What condition am I forgetting to check before moving the stone?
-
-### Hint Level 2 — Direction
-
-Ask which concept, file, or data structure you should inspect.
-
-Example:
-
-> Should this rule be checked in the game engine or the UI?
-
-### Hint Level 3 — Pseudocode
-
-Ask for the logic without finished Python code.
-
-Example:
-
-```text
-if destination is not connected to source:
-    reject the move
-```
-
-Only after serious effort should you review a complete implementation with the teacher.
-
-
-
-
-
-# 14. Your progress map
-
-Use this as a simple map of the whole week.
-
-```text
-START
-  │
-  ▼
-Read START_HERE
-  │
-  ▼
-Read STUDENT_GUIDE + GAME_RULES
-  │
-  ▼
-Mission 0: Engineering setup
-  │
-  ▼
-Mission 1: Board and state
-  │
-  ▼
-Mission 2: Placement engine
-  │
-  ▼
-Mission 3: Winner detection + first pytest tests
-  │
-  ▼
-Mission 4: Movement graph
-  │
-  ▼
-You now have a complete plain game
-  │
-  ▼
-Mission 5: Architecture refactor
-  │
-  ▼
-Mission 6: Rich terminal UI
-  │
-  ▼
-Mission 7: JSON persistence + replay
-  │
-  ▼
-Mission 8: Break it, test it, document it, release it
-  │
-  ▼
-Teacher sign-off + modification challenge
-  │
-  ▼
-Stone Lines: Arena v1.0
-  │
-  ▼
-Old-vs-new reflection
-  │
-  ▼
-DONE
-```
-
-
-# 15. What to do right now
-
-Do these steps now, in order:
-
-1. Finish reading this file.
-2. Open `WEEK_05_STUDENT_GUIDE.md` and read it once.
-3. Open `../project_spec/GAME_RULES.md` and study the fixed game rules.
-4. Open `../project_spec/ARCHITECTURE_AND_SCOPE.md` and understand the boundaries, without trying to build the final structure yet.
-5. Open `starter/README.md`.
-6. Create your own `stone-lines-arena` working directory from the starter files.
-7. Open `missions/00_ENGINEERING_SETUP.md`.
-8. Complete Mission 0.
-9. Show the checkpoint to your teacher.
-10. Only then open Mission 1.
-
-From that point onward, progress through the missions **one at a time and in numerical order**.
-
-
-
-
-## 4. Why a game class is appropriate
-
-One match has values that belong together:
-
-- the board;
-- current player;
-- current phase;
-- count of placed stones;
-- winner.
-
-And behaviours operate on those values:
-
-- place a stone;
-- move a stone;
-- check a winner;
-- switch player;
-- calculate valid destinations.
-
-A class is useful because it groups one match's state with the behaviours that maintain that state.
-
-This is applied OOP review. The goal is not to make everything a class.
-
-## 5. Invariants
-
-An invariant is something that must remain true while the program runs.
-
-Examples for this game:
-
-- board always has nine cells;
-- only X, O, or empty can occupy a cell;
-- no player has more than three stones;
-- a rejected action leaves important state unchanged;
-- movement cannot happen before six stones are placed;
-- only the current player's stone can move;
-- one legal action changes the turn unless it ends the game.
-
-Thinking in invariants helps you design both validation and tests.
-
-
-
-## 8. Separation of concerns
-
-The final project should separate responsibilities.
-
-```text
-game.py       → what moves are legal and how state changes
-ui.py         → what the player sees and types
-storage.py    → how statistics are loaded and saved
-constants.py  → fixed rules/data
-main.py       → coordinates the application
-```
-
-
-### After coding a feature
-
-Test:
-
-- normal valid case;
-- boundary case;
-- obvious invalid case;
-- state after rejection.
-
-### Before committing
-
-Run:
+Commit each completed task and push the same branch:
 
 ```bash
-pytest -q
+git add stone_lines/computer.py
+git commit -m "feat: add random legal move strategy"
+git push origin main
 ```
 
-Then play the affected path manually.
+Commands : git commit -m "feat: add random legal move strategy"
+"commit"	Create a checkpoint in your local repository's history.
+"-m"	Supply a message describing the checkpoint.
+"feat": add random legal move strategy"	Explain what the change accomplishes.
+The message is for humans reading your project's history.
+- feat: usually indicates a new feature.
+- fix: usually indicates a bug fix.
+- docs: usually indicates documentation changes.
+- refactor: usually indicates restructuring code without changing its intended behaviour.
+- test: usually indicates adding or improving tests.
+
+## Reading Map
+
+**Suggested rhythm:** Start with Chapters 1–2; read Chapters 2–3 for Task 01, Chapter 4 for Tasks 02–03, Chapter 5 for Task 04, then Chapters 1 and 4–7 for Task 05. This order lets you learn the ideas near the point where you use them. Move at the pace needed for understanding and revisit earlier chapters when useful.
 
 
-## 15. Recommended Git story
+Work through `../02_PRACTICE/PREPROJECT_WORKED_EXAMPLES.md` and `../02_PRACTICE/KNOWLEDGE_CHECK.md` as practice while reading. Review the full knowledge check with your teacher before Tasks 05–06; use missed or unclear answers to choose which chapters to revisit. It is a learning checkpoint, not a gate that requires all seven readings before Task 00 or Task 01.
 
-Your commit history should describe progress, for example:
+### How to study a chapter
+1. Read the goals and explain any unfamiliar words.
+2. Predict the output of each example before executing it.
+3. Write out a short explanation in your own words.
+4. Complete the chapter's checks on paper/in your notebook.
+5. Explain one idea aloud using an example outside Stone Lines.
 
-```text
-chore: create week 5 project environment
-feat: model board and game state
-feat: implement placement rules
-feat: detect winning lines
-feat: add movement graph and legal moves
-refactor: separate game engine from terminal ui
-style: add rich terminal interface
-feat: persist player statistics in json
-test: cover placement and movement rules
-docs: finish setup and gameplay guide
-release: Stone Lines Arena v1.0
-```
- winning lines detection, movement graph and legal moves has been added
+## CHAPTER ONE (1) WEEK - 06 - READINGS [DECISIONS]
 
+**condition**: An expression that evaluates to True or False to determine whether a rule applies.
 
-## 16. Completion standard
+**decision**: The choices a program makes after evaluating one or more conditions.
 
-You are finished when:
+**action**: The operation carried out as a result of a decision.
 
-- all required behaviour works;
-- tests pass;
-- the teacher acceptance check passes;
-- README is usable by another person;
-- you can explain the major design decisions;
-- you can complete the final modification challenge independently.
+**strategy**: An organised procedure or set of rules for selecting actions.
 
-Proceed through the mission files in order. Do not skip gates because a later feature looks more exciting.
+**priority** : The order of importance given to rules when multiple conditions may apply.
 
+**fallback**: An alternative option used when preferred options are unavailable or no earlier rule applies
 
+**Though they all connects**
 
+- Condition
+Is a winning move available?
 
+- Decision
+Choose the winning move if available.
 
+- Action
+ Play the selected move.
 
-### RULES
+- Strategy and priority
 
-## Players-rule
+Try winning first, then block the opponent, then choose another legal move.
 
-- Two human players play one another.
-- One uses `X`.
-- One uses `O`.
-- Each player owns exactly three stones.
-- `X` takes the first turn.
+- Fallback
+If no preferred move is available, choose a legal alternative.
+# What i understand
+1. Strategy
+A strategy is an organized set of rules or conditions used to decide what action to take in a given situation.
+2. Rule Priority
+Rule priority is the order of importance assigned to rules. Higher-priority rules should be checked before lower-priority rules when conditions overlap.
+3. Fallback
+A fallback is the default action taken when none of the preceding conditions is met. In Python, else is commonly used to provide a fallback.
 
-
-## Phase-rules 1 - Placement
-A placement is invalid if:
-
-- the value is not a valid position;
-- the chosen position is already occupied;
-- placement has already ended;
-- the match is already over.
-
-If no player wins during placement, the phase changes to movement immediately after the sixth valid stone is placed. Because turns alternate `X O X O X O` during placement, `X` takes the first movement turn.
-
-## Phase-rules 2 — Movement
-
-A movement is invalid if:
-
-- source or destination is outside 1–9;
-- source does not contain the current player's stone;
-- destination is occupied;
-- source and destination are not directly connected;
-- movement has not started;
-- the match is already over.
+Key principle: A good decision strategy has clear rules, the correct priority order, and a valid fallback.
 
 
-The UI should clearly show:
+## CHAPTER Two (2) WEEK - 06 - READINGS [(02_STATE_AND_ACTIONS.md)]
 
-- the board;
-- player names and symbols;
-- whose turn it is;
-- the current phase;
-- session wins;
-- useful validation errors;
-- valid destinations after a movable source stone is selected.
+## Learning goals
+Explain what constitutes a state; distinguish possible actions from legal actions; understand why selecting and executing are separate; and describe a game's placement and movement choices using stable data.
 
-## Replay and statistics
+- State is the information that describes what is happening in a system at a particular moment.
+- State snapshot: A record of the state at a specific moment.
+- Why state matters: It helps a program determine which actions are legal and appropriate.
+- Stone Lines example: The board, current player, game phase, and match status.
+Remember: State tells you what is happening now; a decision strategy uses that information to choose what to do next. 🔥
+NOTE:: **The engine also supplies `game.copy()` for creating an independent snapshot. In Week 6, a strategy may work with copied state, but it must not change the real match object.**
+     **A QIUCK TAKEAWAY**
+- Action format: The required structure used to represent a move.
+- Legal action: A move permitted by the rules in the current state.
+- Game engine authority: The engine decides whether a proposed move is legal and controls how it changes the game.
+The main idea: The AI suggests a move; the game engine validates and enforces the rules. 
 
-After a completed match, players may play again without restarting Python.
 
-The application keeps:
 
-- session wins in memory;
-- all-time games, wins, and losses in JSON.
-
-A quit before a winner exists does not count as a completed match.
+### How to study a chapter
+1. Read the goals and explain any unfamiliar words.
+2. Predict the output of each example before executing it.
+3. Write out a short explanation in your own words.
+4. Complete the chapter's checks on paper/in your notebook.
+5. Explain one idea aloud using an example outside Stone Lines.

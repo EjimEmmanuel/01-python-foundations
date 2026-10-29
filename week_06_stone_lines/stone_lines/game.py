@@ -31,7 +31,6 @@ class Game:
         self.finished = False
         self.result = None       # "X", "O", "draw", or None
         self.turns_taken = 0
-
     def player_for(self, symbol):
         if symbol == "X":
             return self.player_x

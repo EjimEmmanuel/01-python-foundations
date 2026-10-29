@@ -107,12 +107,11 @@ Next, consider whether changing the order of the conditions would change the out
 
 ## Check your understanding
 Write answers in your learning notebook before moving forward.
-
-1. What is the difference between a condition and an action?
-2. Why does rule order matter in the fan example?
-3. What makes a strategy deterministic?
-4. Give a real-world example where a fallback is needed.
-5. Why might `choose_action()` return a value instead of directly changing a device or a game board?
+1. What is the difference between a condition and an action? ---> : a "condition" is literally an expression that evaluates to either true or false and decides whether a decision is to be taken while "action" is an operation that is carried out after a decision has been made.
+2. Why does rule order matter in the fan example? ---> : it's because it breeds safty and reduces vulnubility of a system program, and  a condition would be less important or have less priority as to be evaluated for decision making. 
+3. What makes a strategy deterministic? ---> it is when it makes the same decision and provides the same result when given the same output, giving that the internal influncing output remains unchanged
+4. Give a real-world example where a fallback is needed. ---> it is needed for example if there's a list(plate) filled with three unique fruit ["apple", "mango", "orange"] and one needs to be selected if the specified one is not there, given that the strategy give the condition and the action to be taken for the fruit to be selected; if the specified one is not there that is when fallback comes in and any will be picked.
+5. Why might `choose_action()` return a value instead of directly changing a device or a game board? ---> when `choose_action()`  make its decision than taking actions...
 6. Design three rules for a library book-return reminder. Put them in priority order and state the fallback.
 
 **Exit check:** You can take a plain-English decision requirement and express it as ordered pseudocode with a valid fallback.

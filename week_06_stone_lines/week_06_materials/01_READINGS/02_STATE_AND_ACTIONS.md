@@ -102,12 +102,15 @@ For programming, an empty list is not an exception by itself. It is useful infor
 The key ideas generalize well beyond games.
 
 ## Check your understanding
-1. Why is knowing the Stone Lines board alone insufficient to determine every legal move?
-2. In your own words, distinguish “possible” from “legal.”
-3. What is the Python action tuple for placing at screen position 9?
-4. Why must a strategy return an action rather than edit `game.board`?
-5. What does `preview_action()` return, and what should it not change?
-6. What should a decision function return if no actions are available?
-7. Draw a short diagram describing **state → legal actions → selected action → updated state** for a non-game system.
+1. Why is knowing the Stone Lines board alone insufficient to determine every legal move? --->: it is because gmae board is not really the only actual state of the game that is required to determine whether there's a legal action.
+2. In your own words, distinguish “possible” from “legal.” --->: "Possible" 'let's say action' is the avaliable actions that is to be taken when a decision is made while a "legal" is an appriopiate valid actions that is to be taken that doesn't go against the program rule when a decision is made  
+
+3. What is the Python action tuple for placing at screen position 9? --->: it is because it returns a tuple which implies the actual phase and the board position, in a fixed order.
+4. Why must a strategy return an action rather than edit `game.board`? --->: it is because a strategy is an organized set of rules that decides the actions to take in different situations and it includes action validation.
+5. What does `preview_action()` return, and what should it not change? ---> still confusing... 
+6. What should a decision function return if no actions are available? --->: A decision funcction should return a NONE type if theres no actions available.
+7. Draw a short diagram describing **state → legal actions → selected action → updated state** for a non-game system. ---> : FOOD-TECH-COMPANY : **state**: Arrived.
+**legal actions**: checking out product  **selected action** **updated state**: delivered 
+
 
 **Exit check:** You can correctly describe the project action format, produce example legal actions, and explain the game engine's authority over the rules.

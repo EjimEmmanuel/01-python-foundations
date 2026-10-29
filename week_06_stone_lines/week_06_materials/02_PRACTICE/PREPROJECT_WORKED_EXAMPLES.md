@@ -55,8 +55,26 @@ choice = decide_lamp(10)
 **Question:** Why not perform all lamp IO within `decide_lamp()`? **Explanation:** Returning a decision makes the logic reusable and easier to test without attaching a real lamp.
 
 ## Independent exercises (do not look up solutions first)
-1. Write a three-priority decision policy for a bicycle with a low battery, rain sensor and delivery deadline.
-2. List state and legal actions for a file manager where a selected file is read-only.
+1. List state and legal actions for a file manager where a selected file is read-only ---> : The legal actions could be open and read file
+
+2. Explain why a system that chooses between three hardcoded actions is not automatically a machine-learning system ---> : It's because hardcoing in python is not the offical way of handling data in ML systems, it is fetching data from a separate data file or from an API more specifically.
+
 3. Given tasks `['test', 'review', 'deploy']`, write a selector that chooses at random but safely handles an empty list.
-4. Create a policy for a study assistant that prioritizes tomorrow's exam over non-urgent reading, but never schedules work during a medical emergency.
-5. Explain why a system that chooses between three hardcoded actions is not automatically a machine-learning system.
+```python
+def Task_selector(tasks):
+    if not task:
+        return "No Tasks"
+    else: 
+        return random.choice(tasks)
+
+list_tasks = ['test', 'review', 'deploy']
+selected_one = Task_selector(list_tasks)
+
+print(f"The Chosen Task Is: " selected_one)
+```
+
+
+4. Create a policy for a study assistant that prioritizes tomorrow's exam over non-urgent reading, but never schedules work during a medical emergency. ---> :
+
+
+5. Write a three-priority decision policy for a bicycle with a low battery, rain sensor and delivery deadline.  ---> :

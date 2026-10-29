@@ -1,0 +1,38 @@
+{
+    "rfrr\\": {
+        "games": 0,
+        "wins": 0,
+        "losses": 0,
+        "opponents": {}
+    },
+    "wsswws\\": {
+        "games": 0,
+        "wins": 0,
+        "losses": 0,
+        "opponents": {}
+    },
+    "emmanuel": {
+        "games": 1,
+        "wins": 1,
+        "losses": 0,
+        "opponents": {
+            "chioma": {
+                "games": 1,
+                "wins": 1,
+                "losses": 0
+            }
+        }
+    },
+    "chioma": {
+        "games": 1,
+        "wins": 0,
+        "losses": 1,
+        "opponents": {
+            "emmanuel": {
+                "games": 1,
+                "wins": 0,
+                "losses": 1
+            }
+        }
+    }
+}
