@@ -5,9 +5,18 @@
 Use the questions diagnostically as you progress. Revisit the chapters for questions you cannot explain, and review the full check with your teacher before Tasks 05–06. This check helps confirm understanding; it does not replace the reading sequence or task-by-task teacher checkpoints.
 
 ## Part A — Concepts (20 points; 4 each)
-1. Define state, action and legal action, using an example *not* taken from Stone Lines.
-2. Explain the difference between deciding an action and executing it. Why does the distinction matter for testing?
-3. Explain why rule order matters in a decision strategy. Provide a priority conflict.
+1. Define state, action and legal action, using an example *not* taken from Stone Lines. ---> :
+
+a. **state**:  There are specified inf
+b.  **action**: There are certain steps that are made available in a system and has'nt neither been legalized or not.
+c.  **legal actions**: there are specific steps that are to be taken which verifies they follow the system rules
+
+2. Explain the difference between deciding an action and executing it. Why does the distinction matter for testing? ---> Deciding an action differs from executing an action because when an action is been decided it is mainly on returning  the action but when an action is being executed it is mainly printed or displayed
+
+### I'll be right back.
+
+
+3. Explain why rule order matters in a decision strategy. Provide a priority conflict. --->: It matters because of the system needs a way to decide which rule takes priority.
 4. What is a random baseline? What can comparing it against a rule-based strategy reveal?
 5. State one difference between rule-based AI and supervised machine learning.
 

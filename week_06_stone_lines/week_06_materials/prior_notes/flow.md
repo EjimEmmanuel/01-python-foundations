@@ -133,6 +133,8 @@ The strategy implementation must follow the supplied project rules and the exist
 
 Run commands from the root of `week_06_stone_lines/`, with your project environment prepared.
 
+Each task ends with a test gate and a teacher checkpoint. Stop for sign-off before moving to the next task. Finish by updating the project README and completing the reflection in [`../05_ASSESSMENT/REFLECTION.md`](../05_ASSESSMENT/REFLECTION.md).
+
 To run the baseline tests:
 
 ```bash
@@ -157,3 +159,15 @@ Do not edit the supplied gate tests to make your code pass.
 - Test your own code and explain how it works.
 - Obtain the required approval before moving forward.
 - Do not implement future-state search or add Week 7 features.
+
+
+
+Each task ends with a test gate and a teacher checkpoint. Stop for sign-off before moving to the next task. Finish by updating the project README and completing the reflection in [`../05_ASSESSMENT/REFLECTION.md`](../05_ASSESSMENT/REFLECTION.md).
+
+
+
+1. [`PROJECT_OVERVIEW.md`](PROJECT_OVERVIEW.md) — the required result and project boundaries.
+2. [`IMPLEMENTATION_RULES.md`](IMPLEMENTATION_RULES.md) — exact action formats, strategy priorities, scoring, and tie-break rules.
+3. [`TASK_00_ORIENTATION.md`](TASK_00_ORIENTATION.md) — understand the prepared codebase and run its baseline checks before coding.
+4. [`TASK_01_RANDOM.md`](TASK_01_RANDOM.md) through [`TASK_06_RELEASE.md`](TASK_06_RELEASE.md) — complete one task at a time, in order.
+5. [`FINAL_ACCEPTANCE_CHECKLIST.md`](FINAL_ACCEPTANCE_CHECKLIST.md) — use it for the final demonstration.

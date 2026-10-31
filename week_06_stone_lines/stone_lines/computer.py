@@ -1,3 +1,5 @@
+
+import random
 """WEEK 6 STUDENT WORK — decision strategies.
 
 This is intentionally unfinished. Game mechanics, UI, legal actions, and safe
@@ -15,7 +17,10 @@ Task requirements and tests are in the Week 6 student package (03_PROJECT/).
 
 def choose_random_action(game):
     """Week 6 task: select any legal action using random.choice()."""
-    raise NotImplementedError("Complete the Week 6 random strategy task.")
+    legal_actions = game.get_legal_actions()
+    if not legal_actions:
+        return None
+    return random.choice(legal_actions)
 
 
 def find_winning_action(game):

@@ -91,7 +91,7 @@ def pick_task(tasks):
     return random.choice(tasks)
 ```
 
-What will it return if `tasks=[]`? What **kind** of value will it return when `tasks=["review", "test"]`? Can you predict which exact value on every call? Why not?
+What will it return if `tasks=[]`? --->: it should return a nonetype What **kind** of value will it return when `tasks=["review", "test"]`? --->: it sould return an item only. Can you predict which exact value on every call? Why not?
 
 Next, consider why `random.choice(game.get_legal_actions())` would not be safe without first handling an empty list.
 
@@ -99,11 +99,11 @@ Next, consider why `random.choice(game.get_legal_actions())` would not be safe w
 We will create a random *action selector*, not a new rules engine or a simulation platform. It will return an action; the existing `Game` instance will execute it. No machine learning is involved.
 
 ## Check your understanding
-1. Why should randomness operate on a list of legal actions?
-2. What error occurs with `random.choice([])`?
-3. What is a baseline and what can it help you discover?
+1. Why should randomness operate on a list of legal actions? --->: It is because it selects equally under the same  probability situation without being bais against any category.
+2. What error occurs with `random.choice([])`? --->: The error that occours is index error.
+3. What is a baseline and what can it help you discover? ---> "it is a starting point or reference point that you use to meassure progress, changes and performance overtime" It helps you discover how far your over time performance has gone relating to the initial starting point or reference point and how progress you've made.
 4. What does a random seed change? What does it not change?
-5. Why should the decision function not call `game.apply_action()` itself?
+5. Why should the decision function not call `game.apply_action()` itself?--->: it is becuse the function itself does not return the legal actions that is to be randomly selected; it strictly performs the action.
 6. Name one context where random selection is useful and another where it would be unsafe.
 
 **Exit check:** You can design a safe random selector with a documented `None` case and explain its role as a baseline.

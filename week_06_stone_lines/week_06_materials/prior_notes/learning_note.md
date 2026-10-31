@@ -18,6 +18,12 @@ Work through Task 00, then Task 01, and continue in order through Task 06. Read 
 6. Verify and reflect:
 Use the knowledge check as instructed, consult the verification guide, complete the final acceptance checklist, demonstrate your work, and finish 05_ASSESSMENT/REFLECTION.md.
 
+
+## 
+
+**Firm rule:** Only `game.py` decides whether an action is legal or updates the board. A strategy function may inspect a game and return an action. It must not prompt, print, write statistics or directly mutate the board.
+
+## 2. Board indexes and action data
 # Stage B — Read alongside the project
 
 5. Before each task, read its **Required reading** chapters and explain the relevant ideas. Task 01 calls for Chapters 2–3; Tasks 02–03 call for Chapter 4; Task 04 calls for Chapter 5; Task 05 calls for Chapters 1 and 4–7.
@@ -61,6 +67,10 @@ Work through `../02_PRACTICE/PREPROJECT_WORKED_EXAMPLES.md` and `../02_PRACTICE/
 3. Write out a short explanation in your own words.
 4. Complete the chapter's checks on paper/in your notebook.
 5. Explain one idea aloud using an example outside Stone Lines.
+
+## project checkout.
+Each task ends with a test gate and a teacher checkpoint. Stop for sign-off before moving to the next task. Finish by updating the project README and completing the reflection in [`../05_ASSESSMENT/REFLECTION.md`](../05_ASSESSMENT/REFLECTION.md).
+##
 
 ## CHAPTER ONE (1) WEEK - 06 - READINGS [DECISIONS]
 
